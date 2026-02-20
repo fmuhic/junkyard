@@ -91,6 +91,9 @@ local options = {
 
     -- set term gui colors (most terminals support this)
     termguicolors = true,
+
+    -- disable authomatic change of directory
+    autochdir = false
 }
 
 for k, v in pairs(options) do

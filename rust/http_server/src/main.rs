@@ -5,7 +5,7 @@ use std::io::Write;
 fn serve_connection(mut stream: TcpStream) -> Result<(), String> {
     let body = "<html><head></head><body>hello</body></html>".to_string();
     let response = format!("{}{}", "HTTP/1.1 200 OK\r\n\r\n", body);
-    stream.write(response.as_bytes()).unwrap();
+    stream.write_all(response.as_bytes()).unwrap();
     Ok(())
 }
 

@@ -31,6 +31,7 @@ return {
       "norg",
       "php",
       "phpdoc",
+      "prisma",
       "python",
       "r",
       "regex",
