@@ -5,7 +5,7 @@ return {
     hijack_netrw = true,
     open_on_tab = false,
     hijack_cursor = false,
-    update_cwd = true,
+    update_cwd = false,
     hijack_directories = {
       enable = true,
       auto_open = true,
@@ -21,7 +21,7 @@ return {
     },
     update_focused_file = {
       enable = true,
-      update_cwd = true,
+      update_cwd = false,
       ignore_list = {},
     },
     git = {

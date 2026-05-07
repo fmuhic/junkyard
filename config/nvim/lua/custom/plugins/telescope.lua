@@ -75,7 +75,7 @@ return {
           theme = "dropdown",
           order_by = "asc",
           search_by = "title",
-          sync_with_nvim_tree = true,
+          sync_with_nvim_tree = false,
         }
       },
     }

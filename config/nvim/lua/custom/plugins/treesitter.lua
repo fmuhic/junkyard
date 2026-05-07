@@ -50,6 +50,7 @@ return {
       "css",
       "c",
       "cpp",
+      "c_sharp",
       "rust"
     },
     autopairs = {
