@@ -1,0 +1,13 @@
+# The virtual environment is rebuilt with `uv sync`.
+.venv/
+__pycache__/
+.ruff_cache/
+
+# Local credentials. .env.example is the committed template.
+.env
+
+# Eval results are reproduced with the eval scripts.
+outputs/
+
+# Working notes about how the results were reached. They stay local.
+docs/

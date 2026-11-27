@@ -1,0 +1,748 @@
+{
+  "offices": [
+    {
+      "name": "Lisbon",
+      "address": "36 Quarry Road, Lisbon",
+      "manager": "Aiko Novak",
+      "opened": 2011,
+      "headcount": 113,
+      "remote_days": 1,
+      "parental_leave_weeks": 21,
+      "vacation_days": 26
+    },
+    {
+      "name": "Tallinn",
+      "address": "145 Canal Street, Tallinn",
+      "manager": "Kalle Whitlock",
+      "opened": 2003,
+      "headcount": 92,
+      "remote_days": 2,
+      "parental_leave_weeks": 17,
+      "vacation_days": 23
+    },
+    {
+      "name": "Montreal",
+      "address": "142 Canal Street, Montreal",
+      "manager": "Leila Kask",
+      "opened": 2000,
+      "headcount": 328,
+      "remote_days": 1,
+      "parental_leave_weeks": 21,
+      "vacation_days": 25
+    },
+    {
+      "name": "Cape Town",
+      "address": "129 Canal Street, Cape Town",
+      "manager": "Hana Dubois",
+      "opened": 2015,
+      "headcount": 258,
+      "remote_days": 3,
+      "parental_leave_weeks": 19,
+      "vacation_days": 29
+    },
+    {
+      "name": "Wellington",
+      "address": "94 Quarry Road, Wellington",
+      "manager": "Tomas Brandt",
+      "opened": 2005,
+      "headcount": 132,
+      "remote_days": 2,
+      "parental_leave_weeks": 13,
+      "vacation_days": 26
+    },
+    {
+      "name": "Krakow",
+      "address": "136 Lantern Way, Krakow",
+      "manager": "Tomas Whitlock",
+      "opened": 2008,
+      "headcount": 269,
+      "remote_days": 3,
+      "parental_leave_weeks": 21,
+      "vacation_days": 23
+    }
+  ],
+  "teams": [
+    {
+      "name": "Billing",
+      "lead": "Felix Lindqvist",
+      "office": "Krakow",
+      "size": 8,
+      "rotation_days": 14,
+      "channel": "#oncall-billing",
+      "services": [
+        "svc-session-05",
+        "svc-settle-01",
+        "svc-tracer-08"
+      ]
+    },
+    {
+      "name": "Identity",
+      "lead": "Jonas Mensah",
+      "office": "Krakow",
+      "size": 11,
+      "rotation_days": 7,
+      "channel": "#oncall-identity",
+      "services": [
+        "svc-indexer-07",
+        "svc-scoring-07",
+        "svc-push-09"
+      ]
+    },
+    {
+      "name": "Search",
+      "lead": "Inès Tanaka",
+      "office": "Wellington",
+      "size": 10,
+      "rotation_days": 14,
+      "channel": "#oncall-search",
+      "services": [
+        "svc-crawler-03",
+        "svc-gateway-04",
+        "svc-profile-05"
+      ]
+    },
+    {
+      "name": "Data Ingestion",
+      "lead": "Bruno Moreau",
+      "office": "Lisbon",
+      "size": 8,
+      "rotation_days": 7,
+      "channel": "#oncall-data-ingestion",
+      "services": [
+        "svc-invoice-03",
+        "svc-token-08",
+        "svc-refund-07"
+      ]
+    },
+    {
+      "name": "Mobile Apps",
+      "lead": "Esme Aalto",
+      "office": "Lisbon",
+      "size": 8,
+      "rotation_days": 14,
+      "channel": "#oncall-mobile-apps",
+      "services": [
+        "svc-fraud-04",
+        "svc-builder-01",
+        "svc-inbox-09"
+      ]
+    },
+    {
+      "name": "Observability",
+      "lead": "Tomas Silva",
+      "office": "Lisbon",
+      "size": 10,
+      "rotation_days": 14,
+      "channel": "#oncall-observability",
+      "services": [
+        "svc-stream-03",
+        "svc-ingest-08",
+        "svc-alerting-08"
+      ]
+    },
+    {
+      "name": "Payments Platform",
+      "lead": "Teodor Novak",
+      "office": "Wellington",
+      "size": 10,
+      "rotation_days": 7,
+      "channel": "#oncall-payments-platform",
+      "services": [
+        "svc-notify-08",
+        "svc-linter-04",
+        "svc-consent-09"
+      ]
+    },
+    {
+      "name": "Developer Tooling",
+      "lead": "Priya Petrov",
+      "office": "Krakow",
+      "size": 5,
+      "rotation_days": 7,
+      "channel": "#oncall-developer-tooling",
+      "services": [
+        "svc-sms-06",
+        "svc-mailer-04",
+        "svc-limits-04"
+      ]
+    },
+    {
+      "name": "Customer Messaging",
+      "lead": "Rafael Silva",
+      "office": "Montreal",
+      "size": 8,
+      "rotation_days": 14,
+      "channel": "#oncall-customer-messaging",
+      "services": [
+        "svc-query-05",
+        "svc-ledger-08",
+        "svc-parser-04"
+      ]
+    },
+    {
+      "name": "Risk Engine",
+      "lead": "Mara Petrov",
+      "office": "Krakow",
+      "size": 11,
+      "rotation_days": 14,
+      "channel": "#oncall-risk-engine",
+      "services": [
+        "svc-artifact-01",
+        "svc-metrics-02",
+        "svc-audit-03"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-session-05",
+      "team": "Billing",
+      "language": "Java",
+      "tier": 2,
+      "slo": "99.95",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-settle-01",
+      "team": "Billing",
+      "language": "Rust",
+      "tier": 2,
+      "slo": "99.5",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-tracer-08",
+      "team": "Billing",
+      "language": "Go",
+      "tier": 1,
+      "slo": "99.9",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-indexer-07",
+      "team": "Identity",
+      "language": "Rust",
+      "tier": 1,
+      "slo": "99.5",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-scoring-07",
+      "team": "Identity",
+      "language": "TypeScript",
+      "tier": 2,
+      "slo": "99.5",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-push-09",
+      "team": "Identity",
+      "language": "Python",
+      "tier": 3,
+      "slo": "99.9",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-crawler-03",
+      "team": "Search",
+      "language": "Go",
+      "tier": 1,
+      "slo": "99.5",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-gateway-04",
+      "team": "Search",
+      "language": "Go",
+      "tier": 2,
+      "slo": "99.95",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-profile-05",
+      "team": "Search",
+      "language": "Python",
+      "tier": 1,
+      "slo": "99.5",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-invoice-03",
+      "team": "Data Ingestion",
+      "language": "Java",
+      "tier": 3,
+      "slo": "99.95",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-token-08",
+      "team": "Data Ingestion",
+      "language": "Java",
+      "tier": 3,
+      "slo": "99.9",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-refund-07",
+      "team": "Data Ingestion",
+      "language": "Rust",
+      "tier": 1,
+      "slo": "99.9",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-fraud-04",
+      "team": "Mobile Apps",
+      "language": "Rust",
+      "tier": 1,
+      "slo": "99.5",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-builder-01",
+      "team": "Mobile Apps",
+      "language": "Go",
+      "tier": 1,
+      "slo": "99.95",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-inbox-09",
+      "team": "Mobile Apps",
+      "language": "Go",
+      "tier": 2,
+      "slo": "99.95",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-stream-03",
+      "team": "Observability",
+      "language": "Java",
+      "tier": 2,
+      "slo": "99.9",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-ingest-08",
+      "team": "Observability",
+      "language": "Go",
+      "tier": 1,
+      "slo": "99.9",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-alerting-08",
+      "team": "Observability",
+      "language": "Rust",
+      "tier": 2,
+      "slo": "99.5",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-notify-08",
+      "team": "Payments Platform",
+      "language": "Java",
+      "tier": 1,
+      "slo": "99.95",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-linter-04",
+      "team": "Payments Platform",
+      "language": "TypeScript",
+      "tier": 2,
+      "slo": "99.5",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-consent-09",
+      "team": "Payments Platform",
+      "language": "Python",
+      "tier": 3,
+      "slo": "99.5",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-sms-06",
+      "team": "Developer Tooling",
+      "language": "Kotlin",
+      "tier": 3,
+      "slo": "99.95",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-mailer-04",
+      "team": "Developer Tooling",
+      "language": "TypeScript",
+      "tier": 1,
+      "slo": "99.5",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-limits-04",
+      "team": "Developer Tooling",
+      "language": "Kotlin",
+      "tier": 3,
+      "slo": "99.9",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-query-05",
+      "team": "Customer Messaging",
+      "language": "Rust",
+      "tier": 2,
+      "slo": "99.5",
+      "escalation_minutes": 15
+    },
+    {
+      "id": "svc-ledger-08",
+      "team": "Customer Messaging",
+      "language": "Java",
+      "tier": 2,
+      "slo": "99.9",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-parser-04",
+      "team": "Customer Messaging",
+      "language": "Go",
+      "tier": 1,
+      "slo": "99.9",
+      "escalation_minutes": 10
+    },
+    {
+      "id": "svc-artifact-01",
+      "team": "Risk Engine",
+      "language": "Rust",
+      "tier": 3,
+      "slo": "99.9",
+      "escalation_minutes": 5
+    },
+    {
+      "id": "svc-metrics-02",
+      "team": "Risk Engine",
+      "language": "Rust",
+      "tier": 3,
+      "slo": "99.5",
+      "escalation_minutes": 30
+    },
+    {
+      "id": "svc-audit-03",
+      "team": "Risk Engine",
+      "language": "Rust",
+      "tier": 3,
+      "slo": "99.9",
+      "escalation_minutes": 5
+    }
+  ],
+  "products": [
+    {
+      "name": "Halvard Ledger",
+      "sku": "SKU-7576-B",
+      "price_eur": 54,
+      "launched": 2014,
+      "manager": "Inès Brandt",
+      "max_seats": 100
+    },
+    {
+      "name": "Halvard Beacon",
+      "sku": "SKU-3081-A",
+      "price_eur": 17,
+      "launched": 2021,
+      "manager": "Oskar Kask",
+      "max_seats": 500
+    },
+    {
+      "name": "Halvard Atlas",
+      "sku": "SKU-3394-H",
+      "price_eur": 50,
+      "launched": 2017,
+      "manager": "Leila Mensah",
+      "max_seats": 100
+    },
+    {
+      "name": "Halvard Relay",
+      "sku": "SKU-9989-C",
+      "price_eur": 9,
+      "launched": 2012,
+      "manager": "Tomas Varga",
+      "max_seats": 50
+    },
+    {
+      "name": "Halvard Quarry",
+      "sku": "SKU-9627-C",
+      "price_eur": 35,
+      "launched": 2025,
+      "manager": "Ilse Okafor",
+      "max_seats": 100
+    },
+    {
+      "name": "Halvard Harbor",
+      "sku": "SKU-4457-A",
+      "price_eur": 24,
+      "launched": 2015,
+      "manager": "Inès Halloran",
+      "max_seats": 250
+    },
+    {
+      "name": "Halvard Lumen",
+      "sku": "SKU-9211-D",
+      "price_eur": 56,
+      "launched": 2021,
+      "manager": "Esme Kask",
+      "max_seats": 250
+    },
+    {
+      "name": "Halvard Tessera",
+      "sku": "SKU-5249-G",
+      "price_eur": 16,
+      "launched": 2012,
+      "manager": "Leila Whitlock",
+      "max_seats": 250
+    }
+  ],
+  "policies": [
+    {
+      "code": "HR-101",
+      "title": "Probation Period",
+      "department": "People",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-09-01",
+          "facts": {
+            "probation_months": 6,
+            "probation_notice_days": 14
+          }
+        }
+      ]
+    },
+    {
+      "code": "HR-114",
+      "title": "Sick Leave",
+      "department": "People",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-03-01",
+          "facts": {
+            "sick_days": 10,
+            "doctor_note_day": 4
+          }
+        },
+        {
+          "version": 2,
+          "effective_date": "2026-03-01",
+          "facts": {
+            "sick_days": 15,
+            "doctor_note_day": 6
+          }
+        }
+      ]
+    },
+    {
+      "code": "HR-120",
+      "title": "Learning and Development",
+      "department": "People",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-03-01",
+          "facts": {
+            "training_budget_eur": 800,
+            "conference_days": 3
+          }
+        }
+      ]
+    },
+    {
+      "code": "HR-131",
+      "title": "Employee Referrals",
+      "department": "People",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-10-01",
+          "facts": {
+            "referral_bonus_eur": 1500,
+            "referral_wait_months": 6
+          }
+        }
+      ]
+    },
+    {
+      "code": "HR-145",
+      "title": "Sabbatical Leave",
+      "department": "People",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-01-01",
+          "facts": {
+            "sabbatical_years": 4,
+            "sabbatical_weeks": 12
+          }
+        },
+        {
+          "version": 2,
+          "effective_date": "2026-02-01",
+          "facts": {
+            "sabbatical_years": 6,
+            "sabbatical_weeks": 22
+          }
+        }
+      ]
+    },
+    {
+      "code": "IT-201",
+      "title": "Passwords and Accounts",
+      "department": "IT",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-04-01",
+          "facts": {
+            "password_min_length": 16,
+            "password_rotation_days": 90
+          }
+        }
+      ]
+    },
+    {
+      "code": "IT-207",
+      "title": "Laptop Refresh",
+      "department": "IT",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-01-01",
+          "facts": {
+            "refresh_years": 3,
+            "accessory_budget_eur": 250
+          }
+        },
+        {
+          "version": 2,
+          "effective_date": "2026-09-01",
+          "facts": {
+            "refresh_years": 4,
+            "accessory_budget_eur": 350
+          }
+        }
+      ]
+    },
+    {
+      "code": "IT-215",
+      "title": "Software Requests",
+      "department": "IT",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-08-01",
+          "facts": {
+            "software_approval_days": 2,
+            "lead_license_limit_eur": 300
+          }
+        }
+      ]
+    },
+    {
+      "code": "IT-222",
+      "title": "Backups and Retention",
+      "department": "IT",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-09-01",
+          "facts": {
+            "backup_retention_days": 60,
+            "restore_hours": 24
+          }
+        }
+      ]
+    },
+    {
+      "code": "FIN-301",
+      "title": "Travel and Expenses",
+      "department": "Finance",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-05-01",
+          "facts": {
+            "hotel_limit_eur": 135,
+            "meal_allowance_eur": 46
+          }
+        },
+        {
+          "version": 2,
+          "effective_date": "2026-09-01",
+          "facts": {
+            "hotel_limit_eur": 235,
+            "meal_allowance_eur": 56
+          }
+        }
+      ]
+    },
+    {
+      "code": "FIN-310",
+      "title": "Flights",
+      "department": "Finance",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-09-01",
+          "facts": {
+            "premium_economy_hours": 6,
+            "booking_days": 30
+          }
+        }
+      ]
+    },
+    {
+      "code": "FIN-318",
+      "title": "Mileage",
+      "department": "Finance",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-08-01",
+          "facts": {
+            "mileage_cents": 33,
+            "mileage_claim_days": 30
+          }
+        }
+      ]
+    },
+    {
+      "code": "SEC-401",
+      "title": "Security Incidents",
+      "department": "Security",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-02-01",
+          "facts": {
+            "incident_report_hours": 1,
+            "incident_channel": "#security-911"
+          }
+        }
+      ]
+    },
+    {
+      "code": "SEC-409",
+      "title": "Visitors",
+      "department": "Security",
+      "versions": [
+        {
+          "version": 1,
+          "effective_date": "2024-06-01",
+          "facts": {
+            "visitor_notice_hours": 48,
+            "visitor_group_limit": 8
+          }
+        }
+      ]
+    }
+  ]
+}

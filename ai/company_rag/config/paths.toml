@@ -1,0 +1,5 @@
+# Paths are relative to the project folder.
+facts_file = "data/facts.json"
+documents_file = "data/documents.jsonl"
+questions_file = "data/questions.jsonl"
+outputs_dir = "outputs"

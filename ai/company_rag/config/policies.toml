@@ -1,0 +1,283 @@
+# The policies in the handbook. Each fact has a list of possible values, the sentence that states
+# it in the document, and two questions about it: one in the document's words, one paraphrased.
+# A policy with has_update = true also gets a version 2, which changes every value.
+
+[[policies]]
+code = "HR-101"
+title = "Probation Period"
+department = "People"
+has_update = false
+
+[[policies.facts]]
+key = "probation_months"
+choices = [3, 6]
+sentence = "New employees complete a probation period of {v} months."
+literal = "How long is the probation period for new employees, in months?"
+paraphrase = "For how many months is a new hire on trial before the contract becomes permanent?"
+
+[[policies.facts]]
+key = "probation_notice_days"
+choices = [7, 14]
+sentence = "During probation, either side may end the contract with {v} days of notice."
+literal = "How many days of notice apply during the probation period?"
+paraphrase = "If I want to quit while I'm still on trial, how much notice do I have to give?"
+
+[[policies]]
+code = "HR-114"
+title = "Sick Leave"
+department = "People"
+has_update = true
+
+[[policies.facts]]
+key = "sick_days"
+choices = [8, 9, 10, 11, 12, 13, 14, 15]
+sentence = "Employees receive {v} days of paid sick leave per year."
+literal = "How many days of paid sick leave do employees get per year?"
+paraphrase = "How many days can I be off ill with full pay in a year?"
+
+[[policies.facts]]
+key = "doctor_note_day"
+choices = [2, 3, 4]
+sentence = "A medical certificate is required from day {v} of an absence."
+literal = "From which day of an absence is a medical certificate required?"
+paraphrase = "On which day of being ill do I have to bring a note from my physician?"
+
+[[policies]]
+code = "HR-120"
+title = "Learning and Development"
+department = "People"
+has_update = false
+
+[[policies.facts]]
+key = "training_budget_eur"
+choices = [800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2100, 2200, 2300, 2400, 2500]
+sentence = "Every employee has a yearly training budget of {v} EUR."
+literal = "What is the yearly training budget per employee, in EUR?"
+paraphrase = "How much money can I spend on courses and learning each year?"
+
+[[policies.facts]]
+key = "conference_days"
+choices = [2, 3, 4, 5]
+sentence = "Employees may spend up to {v} working days per year at conferences."
+literal = "How many working days per year may employees spend at conferences?"
+paraphrase = "How much work time can I use each year to attend industry events?"
+
+[[policies]]
+code = "HR-131"
+title = "Employee Referrals"
+department = "People"
+has_update = false
+
+[[policies.facts]]
+key = "referral_bonus_eur"
+choices = [1000, 1500, 2000, 2500, 3000, 3500, 4000]
+sentence = "A successful referral earns a bonus of {v} EUR."
+literal = "How large is the referral bonus, in EUR?"
+paraphrase = "What do I get paid if someone I recommend gets hired?"
+
+[[policies.facts]]
+key = "referral_wait_months"
+choices = [3, 6]
+sentence = "The referral bonus is paid after the new hire has completed {v} months."
+literal = "After how many months of the new hire's employment is the referral bonus paid?"
+paraphrase = "How long does the person I recommended need to stay before I receive my reward?"
+
+[[policies]]
+code = "HR-145"
+title = "Sabbatical Leave"
+department = "People"
+has_update = true
+
+[[policies.facts]]
+key = "sabbatical_years"
+choices = [4, 5, 6, 7]
+sentence = "Employees become eligible for a sabbatical after {v} years of service."
+literal = "After how many years of service can employees take a sabbatical?"
+paraphrase = "How long do I need to have worked here before I can take an extended break?"
+
+[[policies.facts]]
+key = "sabbatical_weeks"
+choices = [6, 8, 12]
+sentence = "A sabbatical lasts up to {v} weeks."
+literal = "What is the maximum length of a sabbatical, in weeks?"
+paraphrase = "How long can an extended career break last?"
+
+[[policies]]
+code = "IT-201"
+title = "Passwords and Accounts"
+department = "IT"
+has_update = false
+
+[[policies.facts]]
+key = "password_min_length"
+choices = [12, 14, 16]
+sentence = "Passwords must be at least {v} characters long."
+literal = "What is the minimum password length?"
+paraphrase = "How many characters does my login secret need, at the very least?"
+
+[[policies.facts]]
+key = "password_rotation_days"
+choices = [90, 180, 365]
+sentence = "Passwords must be changed every {v} days."
+literal = "How often must passwords be changed, in days?"
+paraphrase = "After how many days am I forced to pick a new login secret?"
+
+[[policies]]
+code = "IT-207"
+title = "Laptop Refresh"
+department = "IT"
+has_update = true
+
+[[policies.facts]]
+key = "refresh_years"
+choices = [3, 4, 5]
+sentence = "Employee laptops are replaced every {v} years."
+literal = "How often are employee laptops replaced, in years?"
+paraphrase = "How many years do I have to wait for a new work computer?"
+
+[[policies.facts]]
+key = "accessory_budget_eur"
+choices = [150, 200, 250, 300, 350]
+sentence = "Each employee may spend up to {v} EUR on accessories such as monitors and keyboards."
+literal = "What is the accessory budget per employee, in EUR?"
+paraphrase = "How much can I spend on a monitor, a keyboard and similar gear?"
+
+[[policies]]
+code = "IT-215"
+title = "Software Requests"
+department = "IT"
+has_update = false
+
+[[policies.facts]]
+key = "software_approval_days"
+choices = [2, 3, 5]
+sentence = "Software requests are approved or rejected within {v} business days."
+literal = "Within how many business days are software requests decided?"
+paraphrase = "How long do I wait to hear back after asking for a new tool?"
+
+[[policies.facts]]
+key = "lead_license_limit_eur"
+choices = [200, 300, 400, 500, 600, 700, 800, 900, 1000]
+sentence = "A team lead can approve software licenses that cost up to {v} EUR per year."
+literal = "Up to what yearly license cost, in EUR, can a team lead approve software?"
+paraphrase = "What's the most a tool can cost per year before someone above my team lead has to sign off?"
+
+[[policies]]
+code = "IT-222"
+title = "Backups and Retention"
+department = "IT"
+has_update = false
+
+[[policies.facts]]
+key = "backup_retention_days"
+choices = [30, 60, 90]
+sentence = "Backups are kept for {v} days."
+literal = "For how many days are backups kept?"
+paraphrase = "How far back in time can a deleted file still be recovered?"
+
+[[policies.facts]]
+key = "restore_hours"
+choices = [4, 8, 24]
+sentence = "A restore request is handled within {v} hours."
+literal = "Within how many hours is a restore request handled?"
+paraphrase = "If I lose a file, how quickly will IT bring it back?"
+
+[[policies]]
+code = "FIN-301"
+title = "Travel and Expenses"
+department = "Finance"
+has_update = true
+
+[[policies.facts]]
+key = "hotel_limit_eur"
+choices = [120, 125, 130, 135, 140, 145, 150, 155]
+sentence = "The hotel limit is {v} EUR per night."
+literal = "What is the hotel limit per night, in EUR?"
+paraphrase = "How much can I spend on accommodation for one night on a work trip?"
+
+[[policies.facts]]
+key = "meal_allowance_eur"
+choices = [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+sentence = "The daily meal allowance is {v} EUR."
+literal = "What is the daily meal allowance, in EUR?"
+paraphrase = "How much can I spend on food per day while traveling for work?"
+
+[[policies]]
+code = "FIN-310"
+title = "Flights"
+department = "Finance"
+has_update = false
+
+[[policies.facts]]
+key = "premium_economy_hours"
+choices = [6, 8, 10]
+sentence = "Flights longer than {v} hours may be booked in premium economy."
+literal = "Above how many hours of flight time may employees book premium economy?"
+paraphrase = "How long does a flight need to be before I can sit in a nicer seat?"
+
+[[policies.facts]]
+key = "booking_days"
+choices = [14, 21, 30]
+sentence = "Flights should be booked at least {v} days before departure."
+literal = "How many days before departure should flights be booked?"
+paraphrase = "How far ahead should I reserve my plane tickets?"
+
+[[policies]]
+code = "FIN-318"
+title = "Mileage"
+department = "Finance"
+has_update = false
+
+[[policies.facts]]
+key = "mileage_cents"
+choices = [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+sentence = "Private car use is reimbursed at {v} cents per kilometre."
+literal = "What is the mileage rate, in cents per kilometre?"
+paraphrase = "How much do I get back for each km I drive my own car for work?"
+
+[[policies.facts]]
+key = "mileage_claim_days"
+choices = [30, 60]
+sentence = "Mileage must be claimed within {v} days of the trip."
+literal = "Within how many days must mileage be claimed?"
+paraphrase = "How long after a drive can I still ask for my car costs back?"
+
+[[policies]]
+code = "SEC-401"
+title = "Security Incidents"
+department = "Security"
+has_update = false
+
+[[policies.facts]]
+key = "incident_report_hours"
+choices = [1, 2, 4]
+sentence = "Suspected security incidents must be reported within {v} hours."
+literal = "Within how many hours must a suspected security incident be reported?"
+paraphrase = "If I think my account was hacked, how quickly do I have to tell someone?"
+
+[[policies.facts]]
+key = "incident_channel"
+choices = ["#sec-alerts", "#security-911", "#sec-incidents"]
+sentence = "Security incidents are reported in the {v} channel."
+literal = "In which channel are security incidents reported?"
+paraphrase = "Where do I post if I notice something suspicious on my laptop?"
+
+[[policies]]
+code = "SEC-409"
+title = "Visitors"
+department = "Security"
+has_update = false
+
+[[policies.facts]]
+key = "visitor_notice_hours"
+choices = [24, 48]
+sentence = "Visitors must be registered {v} hours in advance."
+literal = "How many hours in advance must visitors be registered?"
+paraphrase = "How early do I need to sign up a guest who comes to the office?"
+
+[[policies.facts]]
+key = "visitor_group_limit"
+choices = [5, 8, 10]
+sentence = "Groups of more than {v} visitors need approval from the office manager."
+literal = "Above what group size do visitors need approval from the office manager?"
+paraphrase = "How many guests can I bring before I need special permission?"

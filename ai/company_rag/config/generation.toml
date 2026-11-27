@@ -1,0 +1,27 @@
+batch_size = 16
+# Answers are one short sentence, so 40 tokens is plenty.
+max_new_tokens = 40
+# The model is told to reply with exactly this text when it can't answer.
+refusal = "NOT FOUND"
+# Before the model runs, check that every name and code in the question appears in the passages.
+# If one doesn't, for example "Oslo" when there is no Oslo office, the answer is NOT FOUND.
+grounding_check = true
+# Names that the grounding check ignores, because questions use them without the passages repeating them.
+grounding_allowlist = ["Halvard", "Halvard Systems"]
+# When the model answers NOT FOUND, or with only a citation like "[1]", ask once more with only the top
+# passage. Most of these failures happen with the evidence in the top passage, and the other passages
+# around it confuse a small model.
+retry_with_top_passage = true
+
+[prompts]
+# Keep this prompt free of example answers. A 1.5B model copies an example like "14 days [2]"
+# into its answers, and a numbered list of rules made it repeat the rules themselves.
+rag = """\
+You answer questions about the company Halvard Systems using only the numbered passages below. \
+Answer in one short sentence, then give the number of the passage you used in square brackets, \
+for example [2]. Write names, codes and channel names exactly as they appear in the passages. \
+If the passages do not contain the answer, reply exactly: NOT FOUND. \
+If two passages disagree, trust the document with the latest effective date."""
+closed_book = """\
+You answer questions about the company Halvard Systems. Answer in one short sentence. \
+If you do not know the answer, reply exactly: NOT FOUND."""

@@ -1,0 +1,4 @@
+# Chunks are built from whole sentences, so a fact is never cut in half.
+max_words = 120
+# Each chunk repeats this many sentences from the end of the previous chunk.
+overlap_sentences = 1

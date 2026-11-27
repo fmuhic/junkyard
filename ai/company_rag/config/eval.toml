@@ -1,0 +1,6 @@
+# The systems that eval_answers.py compares by default. Pass --systems to run others, for example
+# the oracle: uv run eval_answers.py --systems oracle
+# All systems: "closed_book", "baseline_rag", "full_pipeline", "oracle"
+systems = ["closed_book", "baseline_rag", "full_pipeline"]
+# This is how many question types eval_answers.py shows example answers for, after the metrics.
+examples_to_show = 6

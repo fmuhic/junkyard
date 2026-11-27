@@ -1,0 +1,42 @@
+company = "Halvard Systems"
+seed = 7
+# Each document is padded with generic handbook text until it has about this many words.
+# That makes the corpus too large to paste into one prompt, which is why retrieval is needed.
+words_per_document = 900
+
+# The number of questions of each type. Candidates are generated for every fact and then sampled.
+# 96 questions keep the answer eval under two minutes with the three systems in config/eval.toml.
+[question_counts]
+single_fact = 16
+paraphrased = 16
+identifier = 16
+multi_hop = 16
+unanswerable = 16
+updated = 16
+
+# The vocabulary the generator draws from. Every person, team, service and product is fictional.
+[vocabulary]
+offices = ["Lisbon", "Tallinn", "Montreal", "Cape Town", "Wellington", "Krakow"]
+# The unanswerable questions ask about these offices, which the company doesn't have.
+missing_offices = ["Tokyo", "Denver", "Oslo", "Nairobi", "Santiago"]
+teams = [
+    "Billing", "Identity", "Search", "Data Ingestion", "Mobile Apps",
+    "Observability", "Payments Platform", "Developer Tooling", "Customer Messaging", "Risk Engine",
+]
+service_words = [
+    "ledger", "invoice", "token", "session", "crawler", "indexer", "query", "ingest", "parser", "stream",
+    "push", "inbox", "metrics", "tracer", "alerting", "gateway", "settle", "refund", "builder", "artifact",
+    "linter", "notify", "mailer", "sms", "scoring", "fraud", "limits", "profile", "consent", "audit",
+]
+missing_service_words = ["orbit", "falcon", "prism", "anchor", "comet", "glacier"]
+languages = ["Go", "Kotlin", "Python", "Rust", "TypeScript", "Java"]
+products = ["Ledger", "Beacon", "Atlas", "Relay", "Quarry", "Harbor", "Lumen", "Tessera"]
+streets = ["Harbour Lane", "Mill Street", "Quarry Road", "Lantern Way", "Birch Avenue", "Canal Street"]
+first_names = [
+    "Mara", "Tomas", "Inès", "Kalle", "Noor", "Rafael", "Ilse", "Dmitri", "Aiko", "Bruno", "Leila", "Oskar",
+    "Priya", "Jonas", "Esme", "Matteo", "Hana", "Viktor", "Zofia", "Callum", "Amara", "Felix", "Siri", "Teodor",
+]
+last_names = [
+    "Lindqvist", "Ferreira", "Kask", "Okafor", "Brandt", "Novak", "Halloran", "Moreau", "Tanaka", "Silva",
+    "Kowalczyk", "Rahimi", "Eriksen", "Dubois", "Mensah", "Varga", "Castell", "Whitlock", "Aalto", "Petrov",
+]

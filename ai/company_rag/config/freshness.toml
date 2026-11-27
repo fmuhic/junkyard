@@ -1,0 +1,7 @@
+# The freshness demo raises one fact in the database, asks about it again, and then restores it.
+document_id = "FIN-301-v2"
+fact = "hotel_limit_eur"
+increase_by = 60
+# The eval shows that baseline RAG answers this wording correctly. Paraphrases of versioned policies often get
+# "NOT FOUND" even with perfect retrieval, which would hide whether the knowledge changed.
+question = "What is the hotel limit per night, in EUR?"
