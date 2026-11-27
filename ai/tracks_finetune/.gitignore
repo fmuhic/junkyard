@@ -1,0 +1,7 @@
+# The virtual environment is rebuilt with `uv sync`.
+.venv/
+__pycache__/
+.ruff_cache/
+
+# The trained adapter is reproduced with `uv run train.py`.
+outputs/

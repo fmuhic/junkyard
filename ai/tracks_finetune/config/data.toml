@@ -1,0 +1,38 @@
+system_prompt = """\
+Extract the track details from the message. Reply with JSON only, using the keys \
+"artist", "title", "remixer", "label", "bpm" and "key". \
+Use null for the remixer when the track is not a remix."""
+
+# The two splits use different seeds, so no eval example appears in the training data.
+[splits.train]
+size = 400
+seed = 1
+
+[splits.eval]
+size = 60
+seed = 2
+
+[generator]
+bpm_min = 118
+bpm_max = 140
+remix_probability = 0.5
+# Most names have two words, like "Lodru Umsel". This is the chance of a one-word name.
+one_word_name_probability = 0.3
+syllables = ["ka", "lo", "mir", "vex", "tor", "an", "sel", "dru", "no", "zi", "ra", "fen", "ost", "um"]
+title_words = [
+    "Midnight", "Echo", "Glass", "Drift", "Signal", "Velvet", "Orbit", "Static", "Neon", "Tide",
+    "Pulse", "Hollow", "Ember", "Mirage", "Circuit", "Dawn", "Shadow", "Frequency", "Ritual", "Haze",
+]
+label_suffixes = ["Records", "Recordings", "Music", "Audio", "Trax", ""]
+# {remix_paren} becomes " (Name Remix)" and {remix_by} becomes ", remixed by Name".
+# Both are empty when the track is not a remix.
+templates = [
+    "{artist} - {title}{remix_paren} [{label}] {bpm} BPM, key {key}",
+    "new one from {artist} out on {label}: '{title}'{remix_paren}, {bpm} bpm, key {key}",
+    "Just dropped!! {title}{remix_paren} by {artist}. Label: {label}. {bpm}bpm / {key}",
+    '{label} presents {artist} with "{title}"{remix_by}. Tempo {bpm}, Camelot {key}.',
+    "track: {title}{remix_paren}\nartist: {artist}\nlabel: {label}\nbpm: {bpm}\nkey: {key}",
+    "Been playing {artist}'s {title}{remix_by} all week. {bpm} BPM in {key}, out now on {label}",
+    "{key} | {bpm} | {artist} | {title}{remix_paren} | {label}",
+    "Promo: {artist} – {title}{remix_paren}. Release via {label}. ({bpm} BPM, {key})",
+]

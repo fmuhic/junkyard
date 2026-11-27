@@ -1,0 +1,12 @@
+[model]
+name = "Qwen/Qwen2.5-0.5B-Instruct"
+# "main" means the latest version on the Hugging Face Hub. Put a commit hash here to pin one version.
+revision = "main"
+dtype = "bfloat16"
+
+# The base weights are stored in 4-bit NF4 in GPU memory and stay frozen during training.
+[quantization]
+load_in_4bit = true
+bnb_4bit_quant_type = "nf4"
+bnb_4bit_use_double_quant = true
+bnb_4bit_compute_dtype = "bfloat16"

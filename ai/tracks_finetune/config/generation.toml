@@ -1,0 +1,3 @@
+# These settings apply whenever the model writes answers, in eval.py and in extract.py.
+batch_size = 8
+max_new_tokens = 128

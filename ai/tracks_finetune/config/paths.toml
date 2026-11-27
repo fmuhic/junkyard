@@ -1,0 +1,4 @@
+# Paths are relative to the project folder.
+train_file = "data/train.jsonl"
+eval_file = "data/eval.jsonl"
+adapter_dir = "outputs/qwen0.5b-tracks"
