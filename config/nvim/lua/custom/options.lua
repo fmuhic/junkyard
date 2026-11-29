@@ -103,3 +103,7 @@ end
 -- Treat dash separated words as one (one-word)
 vim.cmd [[set iskeyword+=-]]
 vim.cmd [[set guicursor=i:block]]
+
+-- Remote plugins like molten-nvim run through this Python, so it needs pynvim installed.
+-- It lives in its own venv to keep it independent of whatever project venv is active.
+vim.g.python3_host_prog = vim.fn.expand("~/.local/share/nvim/py/bin/python")

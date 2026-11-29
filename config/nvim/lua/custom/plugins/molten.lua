@@ -1,13 +1,10 @@
 return {
   {
-    "benlubas/molten-nvim",
-    version = "^1.0.0", -- Recommended by the author to stick to releases
+    -- pyworks needs its own fork of molten, which fixes cells getting stuck on "On Hold".
+    -- It also needs :MoltenInit to exist when it starts, so molten must not be lazy-loaded.
+    "jeryldev/molten-nvim",
     build = ":UpdateRemotePlugins",
-    init = function()
-      -- These configuration options are optional but highly recommended by the plugin author
-      vim.g.molten_image_provider = "image.nvim"
-      vim.g.molten_output_win_max_height = 20
-    end,
+    lazy = false,
     keys = {
       { "<leader>mi", ":MoltenInit<CR>", desc = "Initialize Molten" },
       { "<leader>me", ":MoltenEvaluateOperator<CR>", desc = "Evaluate Operator" },

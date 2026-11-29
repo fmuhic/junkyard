@@ -1,0 +1,49 @@
+# Font
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 13
+font-feature = -calt
+font-feature = -liga
+font-feature = -dlig
+
+# Window
+window-padding-x = 2
+window-padding-y = 2
+gtk-titlebar = false
+window-decoration = none
+window-show-tab-bar = never
+confirm-close-surface = false
+working-directory = home
+
+# Programs in the terminal can't send desktop notifications, and the bell
+# doesn't ask the desktop for attention, which GNOME shows as a notification.
+desktop-notifications = false
+bell-features = no-system,no-audio,no-attention,title,no-border
+
+term = xterm-256color
+
+# Shell integration would switch the cursor to a bar at the prompt, so it stays off.
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+keybind = shift+enter=text:\x1b\r
+
+# Tokyo Night colors, copied from the alacritty theme.
+background = #1a1b26
+foreground = #a9b1d6
+palette = 0=#32344a
+palette = 1=#f7768e
+palette = 2=#9ece6a
+palette = 3=#e0af68
+palette = 4=#7aa2f7
+palette = 5=#ad8ee6
+palette = 6=#449dab
+palette = 7=#787c99
+palette = 8=#444b6a
+palette = 9=#ff7a93
+palette = 10=#b9f27c
+palette = 11=#ff9e64
+palette = 12=#7da6ff
+palette = 13=#bb9af7
+palette = 14=#0db9d7
+palette = 15=#acb0d0
